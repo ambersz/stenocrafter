@@ -1,0 +1,1 @@
+(function(){"use strict";onmessage=s=>{const{matchers:n,wordlist:t}=s.data;postMessage(i(n,t))};function i(s,n){n.push("");let t=[n];for(;s.length;){const o=s.pop();t=t.flatMap(a=>{const h=[],c=[];for(const e of a)e.match(o)?h.push(e):c.push(e);return[h,c].filter(e=>e.length>1)})}return t.sort((o,a)=>a.length-o.length),{partitions:t}}})();
